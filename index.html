@@ -416,8 +416,9 @@
     left: auto;
     right: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter)));
   }
-  /* 02-breakfast.jpg is saved already mirrored (phone on the left), so the app screen reads the right way round */
+  /* 02-breakfast-v2.jpg has the phone on the left, with the app screen placed onto it */
   .frame--mirror .frame-media img { object-position: 55% 50%; }
+  @media (min-width: 601px) and (max-aspect-ratio: 5/4) { .frame--mirror .frame-media img { object-position: 48% 50%; } }
   /* The two photos blend straight into each other, with no white band between them */
   .frame--quiz::after { display: none; }
   .frame--mirror { margin-top: -32vh; pointer-events: none; }
@@ -828,7 +829,7 @@
     }
     .frame--mirror .frame-media { -webkit-mask-image: none; mask-image: none; }
     /* the photo starts a little lower, so the phone sits below the text */
-    .frame--mirror .frame-media img { position: absolute; top: 15%; height: 100%; object-position: 46% 0; -webkit-mask-image: linear-gradient(transparent, #000 14%); mask-image: linear-gradient(transparent, #000 14%); }
+    .frame--mirror .frame-media img { position: absolute; top: 15%; height: 100%; object-position: 35% 0; -webkit-mask-image: linear-gradient(transparent, #000 14%); mask-image: linear-gradient(transparent, #000 14%); }
     .quiz { margin-top: 20px; }
     .quiz-q { font-size: 15px; }
     .pill { padding: 9px 16px; font-size: 14px; width: auto; }
@@ -935,7 +936,7 @@
         </article>
 
         <article class="frame frame--right frame--mirror">
-          <div class="frame-media"><img src="assets/photos/02-breakfast.jpg" alt="A hand holding a phone with the my magma app's weekly summary, at a sunny breakfast table" width="1536" height="1024" loading="lazy"></div>
+          <div class="frame-media"><img src="assets/photos/02-breakfast-v2.jpg" alt="A hand holding a phone with the my magma app's weekly summary, at a sunny breakfast table" width="3344" height="1882" loading="lazy"></div>
           <div class="frame-text">
             <p class="label">The new way</p>
             <h2 class="heading-lg">Get on with your life. We'll keep watch.</h2>
